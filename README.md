@@ -46,7 +46,7 @@ The crawler discovers additional Thing Descriptions by inspecting TD link annota
 Clone the repository and install the package in editable mode:
 
 ```bash
-git clone <your-repository-url>
-cd td-crawler
+git clone https://github.com/wintechis/wot_td_crawler
+cd wot_td_crawler
 pip install -e .
 ```
