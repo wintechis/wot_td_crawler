@@ -41,6 +41,16 @@ The crawler discovers additional Thing Descriptions by inspecting TD link annota
 }
 ```
 
+## Usage
+```python3
+from wot_td_crawler import crawl
+
+tds = crawl("https://paul.ti.rw.fau.de/~jo00defe/things/ruuvi_3BB3.td.json")
+
+for td in tds:
+    print(td)
+```
+
 ## Installation
 
 Clone the repository and install the package in editable mode:
